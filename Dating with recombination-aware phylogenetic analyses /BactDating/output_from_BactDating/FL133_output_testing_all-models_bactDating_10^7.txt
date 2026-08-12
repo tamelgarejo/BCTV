@@ -1,0 +1,243 @@
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res1) poisson model:
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch length(s).
+Probability of root branch=1.00
+likelihood=-1.21e+03 [-1.23e+03;-1.20e+03]
+prior=-1.13e+03 [-1.19e+03;-1.07e+03]
+mu=2.86e-01 [1.82e-01;3.95e-01]
+sigma=0.00e+00 [0.00e+00;0.00e+00]
+alpha=1.91e+03 [1.20e+03;3.07e+03]
+Root date=547.43 [-226.71;1010.86]
+Root date for most likely root=546.40 [-220.96;1010.86]
+
+> mcmc=as.mcmc.resBactDating(res1)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+77.74748  0.00000 88.88003 
+==========================================================================================
+==========================================================================================
+>>>>>>>>>>>>>>>>>>
+With 10^7
+> print(res2) negbin model
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch length(s).
+Probability of root branch=0.54
+likelihood=-7.71e+02 [-7.93e+02;-7.53e+02]
+prior=-1.04e+03 [-1.11e+03;-9.80e+02]
+mu=6.19e-01 [3.87e-01;9.07e-01]
+sigma=5.19e-01 [3.04e-01;7.94e-01]
+alpha=9.90e+02 [5.75e+02;1.62e+03]
+Root date=1050.34 [-167.89;1558.89]
+Root date for most likely root=1081.63 [-82.52;1533.31]
+
+> mcmc=as.mcmc.resBactDating(res2)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+393.7447 414.6021 330.6671 
+==========================================================================================
+==========================================================================================
+Comparing with 10^7
+> modelcompare(res1,res2) # here see the DIC values
+The first model has DIC=2625.14 and the second model has DIC=1900.84.
+Model 2 is definitely better.
+==========================================================================================
+==========================================================================================
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res3) strictgamma model:
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch length(s).
+Probability of root branch=1.00
+likelihood=-1.21e+03 [-1.23e+03;-1.20e+03]
+prior=-1.13e+03 [-1.22e+03;-1.07e+03]
+mu=2.12e-01 [1.12e-01;3.05e-01]
+sigma=0.00e+00 [0.00e+00;0.00e+00]
+alpha=2.03e+03 [1.19e+03;3.72e+03]
+Root date=210.68 [-1192.71;844.43]
+Root date for most likely root=210.52 [-1128.18;844.43]
+> mcmc=as.mcmc.resBactDating(res3)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+38.35920  0.00000 35.35018 
+==========================================================================================
+==========================================================================================
+>>>>>>>>>>>>>>>>
+with 10^7
+> print(res4) relaxedgamma model:
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch length(s).
+Probability of root branch=0.56
+likelihood=-7.96e+02 [-8.17e+02;-7.75e+02]
+prior=-1.04e+03 [-1.10e+03;-9.78e+02]
+mu=6.29e-01 [3.86e-01;9.34e-01]
+sigma=5.87e-01 [3.35e-01;9.33e-01]
+alpha=9.77e+02 [5.75e+02;1.59e+03]
+Root date=974.80 [-366.30;1550.10]
+Root date for most likely root=957.18 [-397.96;1550.60]
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+398.3271 535.2951 363.1593 
+==========================================================================================
+==========================================================================================>>>>>>>>>>>>>>>>>>>>>
+Comparing with 10^7
+> modelcompare(res3,res4) # here see the DIC values
+The first model has DIC=2659.05 and the second model has DIC=2050.48.
+Model 2 is definitely better.
+==========================================================================================
+==========================================================================================
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res5) mixedgamma model:
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch length(s).
+Probability of root branch=0.52
+likelihood=-7.96e+02 [-8.18e+02;-7.74e+02]
+prior=-1.03e+03 [-1.11e+03;-9.80e+02]
+mu=6.36e-01 [3.73e-01;8.78e-01]
+sigma=5.92e-01 [3.24e-01;8.67e-01]
+alpha=9.62e+02 [6.00e+02;1.66e+03]
+Root date=980.96 [-315.96;1556.01]
+Root date for most likely root=1024.09 [-238.49;1569.68]
+
+> mcmc=as.mcmc.resBactDating(res5)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+371.5550 382.5895 316.1104 
+
+Comparing with 10^7:
+> ##Comparing two models:
+> modelcompare(res4,res5) # here see the DIC values
+The first model has DIC=2050.48 and the second model has DIC=2008.46.
+Model 2 is definitely better.
+==========================================================================================
+==========================================================================================
+==========================================================================================
+THIS MODEL WAS CHOSEN BASED ON ITS LOWEST VALUE OF DIC (SEE TABLE S5)
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res6) arc model:
+Phylogenetic tree dated using BactDating
+
+Phylogenetic tree with 133 tips and 132 internal nodes.
+
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+
+Rooted; includes branch lengths.
+Probability of root branch=1.00
+likelihood=-8.36e+02 [-8.53e+02;-8.21e+02]
+prior=-1.03e+03 [-1.10e+03;-9.84e+02]
+mu=5.50e-01 [3.56e-01;7.67e-01]
+sigma=7.10e+00 [5.65e+00;8.93e+00]
+alpha=9.39e+02 [6.09e+02;1.48e+03]
+Root date=1299.35 [948.26;1545.29]
+Root date for most likely root=1299.06 [967.64;1545.29]
+
+> mcmc=as.mcmc.resBactDating(res6)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+339.9490 501.0000 579.6208 
+
+==========================================================================================
+==========================================================================================
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res7) carc model:
+Phylogenetic tree dated using BactDating
+Phylogenetic tree with 133 tips and 132 internal nodes.
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+Rooted; includes branch lengths.
+Probability of root branch=1.00
+likelihood=-8.47e+02 [-8.65e+02;-8.30e+02]
+prior=-1.04e+03 [-1.10e+03;-9.87e+02]
+mu=5.35e-01 [3.34e-01;7.16e-01]
+sigma=8.15e+00 [6.26e+00;1.04e+01]
+alpha=9.67e+02 [6.20e+02;1.54e+03]
+Root date=1272.14 [852.86;1530.63]
+Root date for most likely root=1272.50 [864.01;1530.63]
+
+> mcmc=as.mcmc.resBactDating(res7)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+279.2119 573.4577 275.6538 
+==========================================================================================
+> modelcompare(res6,res7) # here see the DIC values
+The first model has DIC=1841.25 and the second model has DIC=1915.69.
+Model 1 is definitely better.
+==========================================================================================
+>>>>>>>>>>>>>>>
+with 10^7
+> print(res8) mixedcarc model:
+Phylogenetic tree dated using BactDating
+Phylogenetic tree with 133 tips and 132 internal nodes.
+Tip labels:
+  OP019706_SpCT_2019, OP748234_SpCT_2022, KT583749_SpCT_2014, OL624878_SpCT_2021, OP748230_SpCT_2022, OL624880_SpCT_2021, ...
+Node labels:
+  Root, n1, n2, n3, n4, n5, ...
+Rooted; includes branch lengths.
+Probability of root branch=1.00
+likelihood=-8.47e+02 [-8.65e+02;-8.32e+02]
+prior=-1.03e+03 [-1.10e+03;-9.88e+02]
+mu=5.39e-01 [3.43e-01;7.29e-01]
+sigma=8.08e+00 [6.18e+00;1.03e+01]
+alpha=9.57e+02 [6.27e+02;1.50e+03]
+Root date=1278.47 [899.89;1517.96]
+Root date for most likely root=1278.27 [901.60;1517.96]
+
+> mcmc=as.mcmc.resBactDating(res8)
+> effectiveSize(mcmc)
+      mu    sigma    alpha 
+254.8936 501.0000 262.5071 
+==========================================================================================
+==========================================================================================
+> ##Comparing two models:
+> modelcompare(res6,res8) # here see the DIC values
+The first model has DIC=1841.25 and the second model has DIC=1904.52.
+Model 1 is definitely better.
