@@ -1,0 +1,433 @@
+(base) campus-048-170:LDhat_v2.2a tomasmelgarejo$ ./convert -freqcut 0.1 -seq FL-12-SpCT-m-t-ld.fasta 
+
+
+Reading 12 sequences of length 2922 bases .........
+
+Reading sequences in fasta format.
+Sequence :  1 OP019706_SpCT-2019: T:  918 C:  531 A:  845 G:  628 -:    0 
+Sequence :  2 OP748230_SpCT-2022: T:  913 C:  531 A:  843 G:  634 -:    1 
+Sequence :  3 KT583749_SpCT-2014: T:  909 C:  535 A:  845 G:  633 -:    0 
+Sequence :  4 AY548948_SpCT-1996: T:  914 C:  530 A:  843 G:  635 -:    0 
+Sequence :  5 OP748232_SpCT-2022: T:  909 C:  534 A:  848 G:  631 -:    0 
+Sequence :  6 OP748233_SpCT-2022: T:  910 C:  532 A:  848 G:  632 -:    0 
+Sequence :  7 OP748234_SpCT-2022: T:  910 C:  533 A:  845 G:  634 -:    0 
+Sequence :  8 OL624876_SpCT-2021: T:  912 C:  531 A:  846 G:  633 -:    0 
+Sequence :  9 OL624877_SpCT-2021: T:  911 C:  533 A:  847 G:  631 -:    0 
+Sequence : 10 OL624878_SpCT-2021: T:  913 C:  531 A:  848 G:  630 -:    0 
+Sequence : 11 OL624879_SpCT-2021: T:  908 C:  531 A:  850 G:  633 -:    0 
+Sequence : 12 OL624880_SpCT-2021: T:  909 C:  532 A:  847 G:  634 -:    0 
+
+Sequences read succesfully
+
+
+
+Segregating sites written to file	: sites.txt
+Locations of segregating sites to file	: locs.txt
+
+
+
+Summary of output data
+
+Segregating sites      =       39
+Average PWD            =   13.909
+Watterson theta        =   12.914
+Tajima D statistic     =    0.350
+Fu and Li D* statistic =    1.620
+Variance PWD           =  331.956
+
+(base) campus-048-170:LDhat_v2.2a tomasmelgarejo$ ./pairwise -seq sites.txt -loc locs.txt -lk new12_lk.txt 
+
+Analysing 12 (n=1) sequences of length 39 seg sites
+
+Reading sequences in fasta format.
+Sequence :  1 OP019706_SpCT-2019: T:   18 C:   21 A:    0 G:    0 -:    0 
+Sequence :  2 OP748230_SpCT-2022: T:   33 C:    6 A:    0 G:    0 -:    0 
+Sequence :  3 KT583749_SpCT-2014: T:   35 C:    4 A:    0 G:    0 -:    0 
+Sequence :  4 AY548948_SpCT-1996: T:   20 C:   19 A:    0 G:    0 -:    0 
+Sequence :  5 OP748232_SpCT-2022: T:   29 C:   10 A:    0 G:    0 -:    0 
+Sequence :  6 OP748233_SpCT-2022: T:   29 C:   10 A:    0 G:    0 -:    0 
+Sequence :  7 OP748234_SpCT-2022: T:   36 C:    3 A:    0 G:    0 -:    0 
+Sequence :  8 OL624876_SpCT-2021: T:   31 C:    8 A:    0 G:    0 -:    0 
+Sequence :  9 OL624877_SpCT-2021: T:   33 C:    6 A:    0 G:    0 -:    0 
+Sequence : 10 OL624878_SpCT-2021: T:   32 C:    7 A:    0 G:    0 -:    0 
+Sequence : 11 OL624879_SpCT-2021: T:   34 C:    5 A:    0 G:    0 -:    0 
+Sequence : 12 OL624880_SpCT-2021: T:   34 C:    5 A:    0 G:    0 -:    0 
+
+Sequences read successfully
+
+
+Input average tract length for conversion model: 500
+
+Location of seg sites
+
+  1   32.00
+  2   67.00
+  3   72.00
+  4   73.00
+  5   77.00
+  6   121.00
+  7   154.00
+  8   156.00
+  9   169.00
+ 10   179.00
+ 11   195.00
+ 12   208.00
+ 13   244.00
+ 14   248.00
+ 15   249.00
+ 16   539.00
+ 17   823.00
+ 18   898.00
+ 19   958.00
+ 20   968.00
+ 21   991.00
+ 22   1024.00
+ 23   1048.00
+ 24   1087.00
+ 25   1282.00
+ 26   1297.00
+ 27   1332.00
+ 28   1334.00
+ 29   1632.00
+ 30   1810.00
+ 31   1858.00
+ 32   2015.00
+ 33   2168.00
+ 34   2210.00
+ 35   2312.00
+ 36   2823.00
+ 37   2860.00
+ 38   2862.00
+ 39   2901.00
+
+
+*** Reading pair types ***
+
+
+
+Reading data for pair types
+
+ ....Done!
+
+
+
+*** Calculating distribution of pair types ***
+
+
+
+*** Classifying pairs of sites ***
+
+ ....Done!
+
+
+
+ *** Completed classification of pair types ***
+
+
+
+Old = 77: New = 0: Missing = 0
+
+
+Printing pair types
+
+Num      00    10    01    11    0?    1?    ?0    ?1    ?? 
+
+    5   10    0    0    2    0    0    0    0    0 :   153 
+    6    9    1    1    1    0    0    0    0    0 :    34 
+    7    8    2    2    0    0    0    0    0    0 :   191 
+   10    9    1    0    2    0    0    0    0    0 :    17 
+   11    8    2    1    1    0    0    0    0    0 :     3 
+   12    7    3    2    0    0    0    0    0    0 :     8 
+   19    8    2    0    2    0    0    0    0    0 :    47 
+   20    7    3    1    1    0    0    0    0    0 :     8 
+   21    6    4    2    0    0    0    0    0    0 :   141 
+   23    7    2    1    2    0    0    0    0    0 :     1 
+   25    5    4    3    0    0    0    0    0    0 :     6 
+   26    8    0    0    4    0    0    0    0    0 :     7 
+   28    6    2    2    2    0    0    0    0    0 :     4 
+   30    4    4    4    0    0    0    0    0    0 :    10 
+   34    6    4    1    1    0    0    0    0    0 :     4 
+   35    5    5    2    0    0    0    0    0    0 :    24 
+   39    4    5    3    0    0    0    0    0    0 :     1 
+   41    6    2    1    3    0    0    0    0    0 :     2 
+   42    5    3    2    2    0    0    0    0    0 :     5 
+   53    6    4    0    2    0    0    0    0    0 :     6 
+   55    4    6    2    0    0    0    0    0    0 :    50 
+   58    4    5    2    1    0    0    0    0    0 :     2 
+   60    6    2    0    4    0    0    0    0    0 :     4 
+   64    2    6    4    0    0    0    0    0    0 :    10 
+   67    4    3    2    3    0    0    0    0    0 :     2 
+   71    6    0    0    6    0    0    0    0    0 :     1 
+
+
+*** Reading likelihoods for pair types ***
+
+  ...Done!
+
+
+
+Do you wish to change grid over which to estimate likelihoods for (default = 101 points, 4Ner 0 - 100.0) (1/0) :0
+
+Likelihood estimation with 4Ner =   0.00:  -15229.550
+Likelihood estimation with 4Ner =   1.00:  -15173.905
+Likelihood estimation with 4Ner =   2.00:  -15210.933
+Likelihood estimation with 4Ner =   3.00:  -15247.964
+Likelihood estimation with 4Ner =   4.00:  -15281.415
+Likelihood estimation with 4Ner =   5.00:  -15309.680
+Likelihood estimation with 4Ner =   6.00:  -15334.983
+Likelihood estimation with 4Ner =   7.00:  -15358.552
+Likelihood estimation with 4Ner =   8.00:  -15378.447
+Likelihood estimation with 4Ner =   9.00:  -15397.209
+Likelihood estimation with 4Ner =  10.00:  -15413.805
+Likelihood estimation with 4Ner =  11.00:  -15429.174
+Likelihood estimation with 4Ner =  12.00:  -15444.113
+Likelihood estimation with 4Ner =  13.00:  -15457.443
+Likelihood estimation with 4Ner =  14.00:  -15469.488
+Likelihood estimation with 4Ner =  15.00:  -15480.392
+Likelihood estimation with 4Ner =  16.00:  -15491.094
+Likelihood estimation with 4Ner =  17.00:  -15500.685
+Likelihood estimation with 4Ner =  18.00:  -15510.455
+Likelihood estimation with 4Ner =  19.00:  -15519.173
+Likelihood estimation with 4Ner =  20.00:  -15527.658
+Likelihood estimation with 4Ner =  21.00:  -15535.601
+Likelihood estimation with 4Ner =  22.00:  -15542.868
+Likelihood estimation with 4Ner =  23.00:  -15550.059
+Likelihood estimation with 4Ner =  24.00:  -15556.768
+Likelihood estimation with 4Ner =  25.00:  -15562.896
+Likelihood estimation with 4Ner =  26.00:  -15569.150
+Likelihood estimation with 4Ner =  27.00:  -15575.556
+Likelihood estimation with 4Ner =  28.00:  -15581.090
+Likelihood estimation with 4Ner =  29.00:  -15586.544
+Likelihood estimation with 4Ner =  30.00:  -15591.682
+Likelihood estimation with 4Ner =  31.00:  -15596.417
+Likelihood estimation with 4Ner =  32.00:  -15601.203
+Likelihood estimation with 4Ner =  33.00:  -15605.923
+Likelihood estimation with 4Ner =  34.00:  -15610.533
+Likelihood estimation with 4Ner =  35.00:  -15615.032
+Likelihood estimation with 4Ner =  36.00:  -15619.276
+Likelihood estimation with 4Ner =  37.00:  -15622.962
+Likelihood estimation with 4Ner =  38.00:  -15627.233
+Likelihood estimation with 4Ner =  39.00:  -15631.198
+Likelihood estimation with 4Ner =  40.00:  -15635.161
+Likelihood estimation with 4Ner =  41.00:  -15638.659
+Likelihood estimation with 4Ner =  42.00:  -15642.155
+Likelihood estimation with 4Ner =  43.00:  -15645.777
+Likelihood estimation with 4Ner =  44.00:  -15649.098
+Likelihood estimation with 4Ner =  45.00:  -15652.244
+Likelihood estimation with 4Ner =  46.00:  -15655.497
+Likelihood estimation with 4Ner =  47.00:  -15658.449
+Likelihood estimation with 4Ner =  48.00:  -15661.567
+Likelihood estimation with 4Ner =  49.00:  -15664.938
+Likelihood estimation with 4Ner =  50.00:  -15668.089
+Likelihood estimation with 4Ner =  51.00:  -15670.841
+Likelihood estimation with 4Ner =  52.00:  -15673.062
+Likelihood estimation with 4Ner =  53.00:  -15675.180
+Likelihood estimation with 4Ner =  54.00:  -15677.255
+Likelihood estimation with 4Ner =  55.00:  -15679.046
+Likelihood estimation with 4Ner =  56.00:  -15680.739
+Likelihood estimation with 4Ner =  57.00:  -15682.242
+Likelihood estimation with 4Ner =  58.00:  -15683.694
+Likelihood estimation with 4Ner =  59.00:  -15685.140
+Likelihood estimation with 4Ner =  60.00:  -15686.512
+Likelihood estimation with 4Ner =  61.00:  -15687.735
+Likelihood estimation with 4Ner =  62.00:  -15688.950
+Likelihood estimation with 4Ner =  63.00:  -15690.024
+Likelihood estimation with 4Ner =  64.00:  -15691.047
+Likelihood estimation with 4Ner =  65.00:  -15691.887
+Likelihood estimation with 4Ner =  66.00:  -15692.797
+Likelihood estimation with 4Ner =  67.00:  -15693.639
+Likelihood estimation with 4Ner =  68.00:  -15694.443
+Likelihood estimation with 4Ner =  69.00:  -15695.236
+Likelihood estimation with 4Ner =  70.00:  -15695.924
+Likelihood estimation with 4Ner =  71.00:  -15696.623
+Likelihood estimation with 4Ner =  72.00:  -15697.339
+Likelihood estimation with 4Ner =  73.00:  -15697.996
+Likelihood estimation with 4Ner =  74.00:  -15698.648
+Likelihood estimation with 4Ner =  75.00:  -15699.301
+Likelihood estimation with 4Ner =  76.00:  -15699.954
+Likelihood estimation with 4Ner =  77.00:  -15700.529
+Likelihood estimation with 4Ner =  78.00:  -15701.176
+Likelihood estimation with 4Ner =  79.00:  -15701.779
+Likelihood estimation with 4Ner =  80.00:  -15702.324
+Likelihood estimation with 4Ner =  81.00:  -15702.834
+Likelihood estimation with 4Ner =  82.00:  -15703.344
+Likelihood estimation with 4Ner =  83.00:  -15703.912
+Likelihood estimation with 4Ner =  84.00:  -15704.470
+Likelihood estimation with 4Ner =  85.00:  -15705.015
+Likelihood estimation with 4Ner =  86.00:  -15705.496
+Likelihood estimation with 4Ner =  87.00:  -15705.968
+Likelihood estimation with 4Ner =  88.00:  -15706.438
+Likelihood estimation with 4Ner =  89.00:  -15706.921
+Likelihood estimation with 4Ner =  90.00:  -15707.391
+Likelihood estimation with 4Ner =  91.00:  -15707.848
+Likelihood estimation with 4Ner =  92.00:  -15708.318
+Likelihood estimation with 4Ner =  93.00:  -15708.740
+Likelihood estimation with 4Ner =  94.00:  -15709.185
+Likelihood estimation with 4Ner =  95.00:  -15709.603
+Likelihood estimation with 4Ner =  96.00:  -15710.046
+Likelihood estimation with 4Ner =  97.00:  -15710.507
+Likelihood estimation with 4Ner =  98.00:  -15710.931
+Likelihood estimation with 4Ner =  99.00:  -15711.352
+Likelihood estimation with 4Ner = 100.00:  -15711.733
+
+Results of Estimation
+
+ 4Ner(region)       Lkmax     Type
+
+    0.00   -15229.550    1
+    1.00   -15173.905    1
+    2.00   -15210.933    1
+    3.00   -15247.964    1
+    4.00   -15281.415    1
+    5.00   -15309.680    1
+    6.00   -15334.983    1
+    7.00   -15358.552    1
+    8.00   -15378.447    1
+    9.00   -15397.209    1
+   10.00   -15413.805    1
+   11.00   -15429.174    1
+   12.00   -15444.113    1
+   13.00   -15457.443    1
+   14.00   -15469.488    1
+   15.00   -15480.392    1
+   16.00   -15491.094    1
+   17.00   -15500.685    1
+   18.00   -15510.455    1
+   19.00   -15519.173    1
+   20.00   -15527.658    1
+   21.00   -15535.601    1
+   22.00   -15542.868    1
+   23.00   -15550.059    1
+   24.00   -15556.768    1
+   25.00   -15562.896    1
+   26.00   -15569.150    1
+   27.00   -15575.556    1
+   28.00   -15581.090    1
+   29.00   -15586.544    1
+   30.00   -15591.682    1
+   31.00   -15596.417    1
+   32.00   -15601.203    1
+   33.00   -15605.923    1
+   34.00   -15610.533    1
+   35.00   -15615.032    1
+   36.00   -15619.276    1
+   37.00   -15622.962    1
+   38.00   -15627.233    1
+   39.00   -15631.198    1
+   40.00   -15635.161    1
+   41.00   -15638.659    1
+   42.00   -15642.155    1
+   43.00   -15645.777    1
+   44.00   -15649.098    1
+   45.00   -15652.244    1
+   46.00   -15655.497    1
+   47.00   -15658.449    1
+   48.00   -15661.567    1
+   49.00   -15664.938    1
+   50.00   -15668.089    1
+   51.00   -15670.841    2
+   52.00   -15673.062    2
+   53.00   -15675.180    2
+   54.00   -15677.255    2
+   55.00   -15679.046    2
+   56.00   -15680.739    2
+   57.00   -15682.242    2
+   58.00   -15683.694    2
+   59.00   -15685.140    2
+   60.00   -15686.512    2
+   61.00   -15687.735    2
+   62.00   -15688.950    2
+   63.00   -15690.024    2
+   64.00   -15691.047    2
+   65.00   -15691.887    2
+   66.00   -15692.797    2
+   67.00   -15693.639    2
+   68.00   -15694.443    2
+   69.00   -15695.236    2
+   70.00   -15695.924    2
+   71.00   -15696.623    2
+   72.00   -15697.339    2
+   73.00   -15697.996    2
+   74.00   -15698.648    2
+   75.00   -15699.301    2
+   76.00   -15699.954    2
+   77.00   -15700.529    2
+   78.00   -15701.176    2
+   79.00   -15701.779    2
+   80.00   -15702.324    2
+   81.00   -15702.834    2
+   82.00   -15703.344    2
+   83.00   -15703.912    2
+   84.00   -15704.470    2
+   85.00   -15705.015    2
+   86.00   -15705.496    2
+   87.00   -15705.968    2
+   88.00   -15706.438    2
+   89.00   -15706.921    2
+   90.00   -15707.391    2
+   91.00   -15707.848    2
+   92.00   -15708.318    2
+   93.00   -15708.740    2
+   94.00   -15709.185    2
+   95.00   -15709.603    2
+   96.00   -15710.046    2
+   97.00   -15710.507    2
+   98.00   -15710.931    2
+   99.00   -15711.352    2
+  100.00   -15711.733    2
+
+
+Maximum at 4Ner(region) = 1.000 : Lk = -15173.905 
+
+
+
+Calculating fits
+
+
+
+Do you wish to carry out a sliding windows analysis? (yes=1/no=0):0
+
+
+Print out table of Rmin values?
+(0=No, 1=Total only, 2=Full table):0
+
+
+Estimate 4Ner by moment method? (yes=1, no=0)1
+
+
+Estimatng 4Ner by Wakeley (1997):  avPWD = 13.909, varPWD = 80.052 :: 4Ner = 3.900
+
+
+
+Do you wish to test for recombination? (yes=1, no=0): 1
+
+
+Testing for recombination and analysing patterns of linkage disequilibrium
+
+
+
+Observed LD statistics
+
+	Npairs       =      741
+    Lkmax        = -15173.91
+	G4           =    49597
+	corr(r2,D)   = -0.01761
+	corr(D',d)   = -0.05771
+
+Shuffle 100
+Shuffle 200
+Shuffle 300
+Shuffle 400
+Shuffle 500
+Shuffle 600
+Shuffle 700
+Shuffle 800
+Shuffle 900
+Shuffle 1000
+
+Results of shuffling
+
+Proportion Lkmax <= estimated      = 0.4670
+Proportion G4 >= G4 estimated      = 0.1360
+Proportion corr(r2,d) <= estimated = 0.3270
+Proportion corr(D',d) <= estimated = 0.1460

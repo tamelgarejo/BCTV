@@ -1,0 +1,237 @@
+Physical cores: 4
+Logical cores:  8
+Memory:         8GB
+Extensions:     AVX
+
+WARNING: Partition DATA: Sequences KT276899_CO_2014 and KX867043_CO_2013 are identical
+WARNING: Partition DATA: Sequences KT276899_CO_2014 and KX867047_CO_2014 are identical
+WARNING: Partition DATA: Sequences KT276899_CO_2014 and KX867050_CO_2014 are identical
+WARNING: Partition DATA: Sequences KT276899_CO_2014 and KX867052_CO_2015 are identical
+WARNING: Partition DATA: Sequences KT276904_Svr_2006 and KT276905_Svr_2006 are identical
+WARNING: Partition DATA: Sequences KT276904_Svr_2006 and KT276910_Svr_2007 are identical
+WARNING: Partition DATA: Sequences KT276904_Svr_2006 and KT276913_Svr_2007 are identical
+WARNING: Partition DATA: Sequences KT276906_Svr_2006 and KT276907_Svr_2006 are identical
+WARNING: Partition DATA: Sequences KT276906_Svr_2006 and KT276912_Svr_2007 are identical
+WARNING: Partition DATA: Sequences KT276906_Svr_2006 and KT276914_Svr_2007 are identical
+WARNING: Partition DATA: Sequences KT583728_CO_2013 and KT583730_CO_2013 are identical
+WARNING: Partition DATA: Sequences KT583728_CO_2013 and KU892790_CO_2008 are identical
+WARNING: Partition DATA: Sequences KT583733_CO_2013 and KT583737_CO_2013 are identical
+WARNING: Partition DATA: Sequences KT583733_CO_2013 and OP748229_CO_2022 are identical
+WARNING: Partition DATA: Sequences KX867028_Svr_2006 and KX867037_Svr_2007 are identical
+WARNING: Partition DATA: Sequences KX867034_Log_2006 and KX867040_Log_2013 are identical
+WARNING: Partition DATA: Sequences KX867034_Log_2006 and KX867041_Log_2013 are identical
+WARNING: Partition DATA: Sequences KX867039_Wor_2012 and KX867045_Wor_2014 are identical
+WARNING: Partition DATA: Sequences KX867039_Wor_2012 and KX867053_Wor_2015 are identical
+WARNING: Partition DATA: Sequences KX867039_Wor_2012 and KX867055_Wor_2015 are identical
+WARNING: Partition DATA: Sequences KX867039_Wor_2012 and MW182244_Wor_2020 are identical
+WARNING: Partition DATA: Sequences KX867039_Wor_2012 and MW188519_Wor_2020 are identical
+WARNING: Partition DATA: Sequences KX867048_CO_2014 and KX867056_CO_2015 are identical
+WARNING: Partition DATA: Sequences OL624878_SpCT_2021 and OP748230_SpCT_2022 are identical
+WARNING: Partition DATA: Sequences OL624879_SpCT_2021 and OL624880_SpCT_2021 are identical
+WARNING: Partition DATA: Sequences OP748232_SpCT_2022 and OP748233_SpCT_2022 are identical
+WARNING: Partition DATA: Sequences OP748238_Wor_2022 and OP748240_Wor_2022 are identical
+WARNING: MSA has not enough sites to infer reliable results
+Creating new checkpoint file: NRR1-133.fasta.ckp
+--------------------------------------------------------------------------------
+ModelTest-NG v0.1.7
+
+Input data:
+  MSA:        NRR1-133.fasta
+  Tree:       Maximum parsimony
+    file:           -
+  #taxa:            133
+  #sites:           278
+  #patterns:        162
+  Max. thread mem:  10 MB
+
+Output:
+  Log:           NRR1-133.fasta.log
+  Starting tree: NRR1-133.fasta.tree
+  Results:       NRR1-133.fasta.out
+
+Selection options:
+  # dna schemes:      11
+  # dna models:       88
+  include model parameters:
+    Uniform:         true
+    p-inv (+I):      true
+    gamma (+G):      true
+    both (+I+G):     true
+    free rates (+R): false
+    fixed freqs:     true
+    estimated freqs: true
+    #categories:     4
+  gamma rates mode:   mean
+  asc bias:           none
+  epsilon (opt):      0.01
+  epsilon (par):      0.05
+  keep branches:      false
+
+Additional options:
+  verbosity:        very low
+  threads:          1/4
+  RNG seed:         12345
+  subtree repeats:  enabled
+--------------------------------------------------------------------------------
+modeltest-ng was called as follows: 
+>> bin/modeltest-ng -i NRR1-133.fasta -d nt -h uigf -f ef 
+
+
+modeltest-ng: Warning: You are using one single thread out of 4 physical cores.
+modeltest-ng:          You can set the number of threads with -p argument.
+modeltest-ng: Try 'modeltest-ng --help' or 'modeltest-ng --usage' for more information
+
+Partition 1/1
+
+ ----ID---  ----MODEL---- ---Time--- -Elapsed--- -------LnL------- -Alpha- -P-inv-
+
+Computation of likelihood scores completed. It took 0h:00:17
+
+BIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM2uf+G4          6     -3133.4574      7780.7448         0.0000    0.4989
+       2  TPM2uf+I+G4        7     -3130.7869      7781.0315         0.2866    0.4323
+       3  TIM2+G4            7     -3133.3984      7786.2544         5.5096    0.0317
+       4  TIM2+I+G4          8     -3130.6350      7786.3553         5.6105    0.0302
+       5  TVM+G4             8     -3132.9541      7790.9936        10.2487    0.0030
+       6  TVM+I+G4           9     -3130.1622      7791.0374        10.2926    0.0029
+       7  HKY+I+G4           6     -3141.0817      7795.9935        15.2486    0.0002
+       8  GTR+I+G4          10     -3129.9174      7796.1753        15.4305    0.0002
+       9  HKY+G4             5     -3144.0446      7796.2917        15.5469    0.0002
+      10  GTR+G4             9     -3132.8065      7796.3260        15.5812    0.0002
+--------------------------------------------------------------------------------
+Best model according to BIC
+---------------------------
+Model:              TPM2uf+G4
+lnL:                -3133.4574
+Frequencies:        0.3523 0.1425 0.1225 0.3827
+Subst. Rates:       0.4218 1.3202 0.4218 1.0000 1.3202 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.5250
+Score:              7780.7448
+Weight:             0.4989
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.5341
+Gamma-Inv:          0.4659
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3791
+Alpha:              0.5242
+Alpha-P.Inv:        0.8991
+P.Inv-Alpha:        0.2134
+Frequencies:        0.3514 0.1429 0.1228 0.3829 
+
+Commands:
+  > phyml  -i NRR1-133.fasta -m 010212 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR1-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR1-133.fasta --model TPM2uf+G4
+  > paup -s NRR1-133.fasta
+  > iqtree -s NRR1-133.fasta -m TPM2uf+G4
+
+AIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM2uf+I+G4        7     -3130.7869      6801.5738         0.0000    0.4713
+       2  TIM2+I+G4          8     -3130.6350      6803.2700         1.6962    0.2018
+       3  TVM+I+G4           9     -3130.1622      6804.3245         2.7507    0.1191
+       4  TPM2uf+G4          6     -3133.4574      6804.9148         3.3410    0.0887
+       5  GTR+I+G4          10     -3129.9174      6805.8348         4.2610    0.0560
+       6  TIM2+G4            7     -3133.3984      6806.7967         5.2230    0.0346
+       7  TVM+G4             8     -3132.9541      6807.9083         6.3345    0.0198
+       8  GTR+G4             9     -3132.8065      6809.6130         8.0393    0.0085
+       9  TPM1uf+I+G4        7     -3139.5943      6819.1886        17.6149    0.0001
+      10  HKY+I+G4           6     -3141.0817      6820.1634        18.5896    0.0000
+--------------------------------------------------------------------------------
+Best model according to AIC
+---------------------------
+Model:              TPM2uf+I+G4
+lnL:                -3130.7869
+Frequencies:        0.3508 0.1429 0.1235 0.3828
+Subst. Rates:       0.4316 1.3372 0.4316 1.0000 1.3372 1.0000 
+Inv. sites prop:    0.2132
+Gamma shape:        0.8989
+Score:              6801.5738
+Weight:             0.4713
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.1516
+Gamma-Inv:          0.8484
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3813
+Alpha:              0.5196
+Alpha-P.Inv:        0.8981
+P.Inv-Alpha:        0.2135
+Frequencies:        0.3502 0.1452 0.1225 0.3821 
+
+Commands:
+  > phyml  -i NRR1-133.fasta -m 010212 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR1-133.fasta -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR1-133.fasta --model TPM2uf+I+G4
+  > paup -s NRR1-133.fasta
+  > iqtree -s NRR1-133.fasta -m TPM2uf+I+G4
+
+AICc      model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  JC                 0     -3386.4337     17216.8674         0.0000    1.0000
+       2  JC+G4              1     -3223.1506     17737.3012       520.4339    0.0000
+       3  JC+I               1     -3259.9679     17810.9358       594.0685    0.0000
+       4  K80                1     -3372.5768     18036.1536       819.2862    0.0000
+       5  K80+G4             2     -3207.7119     18693.4238      1476.5564    0.0000
+       6  JC+I+G4            2     -3220.4658     18718.9315      1502.0642    0.0000
+       7  K80+I              2     -3245.1699     18768.3397      1551.4723    0.0000
+       8  TPM3               2     -3358.9424     18995.8848      1779.0174    0.0000
+       9  TPM1               2     -3371.2705     19020.5410      1803.6736    0.0000
+      10  TrNef              2     -3371.3619     19020.7238      1803.8564    0.0000
+--------------------------------------------------------------------------------
+Best model according to AICc
+---------------------------
+Model:              JC
+lnL:                -3386.4337
+Frequencies:        0.2500 0.2500 0.2500 0.2500
+Subst. Rates:       1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 
+Inv. sites prop:    -
+Gamma shape:        -
+Score:              17216.8674
+Weight:             1.0000
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.0000
+Gamma-Inv:          -
+Frequencies:        -
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3824
+Alpha:              0.5304
+Alpha-P.Inv:        -
+P.Inv-Alpha:        -
+Frequencies:        -
+
+Commands:
+  > phyml  -i NRR1-133.fasta -m 000000 -f 0.25,0.25,0.25,0.25 -v 0 -a 0 -c 1 -o tlr
+  > raxmlHPC-SSE3 -s NRR1-133.fasta -c 1 -m GTRCAT --JC69 -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR1-133.fasta --model JC
+  > paup -s NRR1-133.fasta
+  > iqtree -s NRR1-133.fasta -m JC
+Summary:
+
+Partition 1/1:
+                         Model         Score        Weight
+----------------------------------------------------------
+       BIC           TPM2uf+G4     7780.7448        0.4989
+       AIC         TPM2uf+I+G4     6801.5738        0.4713
+      AICc                  JC    17216.8674        1.0000
+
+Execution results written to NRR1-133.fasta.out
+Starting tree written to NRR1-133.fasta.tree

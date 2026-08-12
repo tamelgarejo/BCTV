@@ -1,0 +1,91 @@
+(base) tomasmelgarejo@campus-046-253 ~ % HYPHYMPI
+
+           /HYPHY 2.5.8(MPI) for Darwin on x86_64\           
+***************** TYPES OF STANDARD ANALYSES *****************
+
+
+	(1) Selection Analyses
+	(2) Evolutionary Hypothesis Testing
+	(3) Relative evolutionary rate inference
+	(4) Coevolutionary analysis
+	(5) Basic Analyses
+	(6) Codon Selection Analyses
+	(7) Compartmentalization
+	(8) Data File Tools
+	(9) Miscellaneous
+	(10) Model Comparison
+	(11) Molecular Clock
+	(12) Phylogeny Reconstruction
+	(13) Positive Selection
+	(14) Recombination
+	(15) Selection/Recombination
+	(16) Relative Rate
+	(17) Relative Ratio
+
+ Please select type of analyses you want to list (or press ENTER to process custom batch file):14
+
+***************** FILES IN 'Recombination' ***************** 
+
+
+	(1) [GARD] Screen an alignment using GARD (requires an MPI environment).
+	(2) Process GARD results.
+	(3) A Likelihood Ratio Test to detect conflicting phylogenetic signal Huelsenbeck and Bull, 1996. [Contributed by Olivier Fedrigo].
+	(4) Search an alignment for a single breakpoint.
+	(5) Plot genetic distances (similarity) of one sequence against all others in an alignment, using a sliding window. Optionally, determine NJ-based clustering and bootstrap support in every window. This is a HyPhy adaptation of the excellent (but Windows only tool) SimPlot (and/or VarPlot) written by Stuart Ray (http://sray.med.som.jhmi.edu/SCRoftware/simplot/)
+
+ Please select the analysis you would like to perform (or press ENTER to return to the list of analysis types):1
+
+Analysis Description
+--------------------
+GARD : Genetic Algorithms for Recombination Detection. Implements a
+heuristic approach to screening alignments of sequences for
+recombination, by using the CHC genetic algorithm to search for
+phylogenetic incongruence among different partitions of the data. The
+number of partitions is determined using a step-up procedure, while the
+placement of breakpoints is searched for with the GA. The best fitting
+model (based on c-AIC) is returned; and additional post-hoc tests run to
+distinguish topological incongruence from rate-variation.
+
+- __Requirements__: A sequence alignment.
+
+- __Citation__: **Automated Phylogenetic Detection of Recombination Using a Genetic
+Algorithm**, _Mol Biol Evol 23(10), 1891–1901
+
+- __Written by__: Sergei L Kosakovsky Pond
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 0.1
+
+type: nucleotide
+
+Select a sequence alignment file (`/Users/tomasmelgarejo/`) FL-133-m-t.fasta
+rv: None
+>Loaded a nucleotide multiple sequence alignment with **133** sequences, **2930** sites (1663 of which are variable) from `/Users/tomasmelgarejo/FL-136-m-t.fasta`
+>Minimum size of a partition is set to be 269 sites
+
+
+### Fitting the baseline (single-partition; no breakpoints) model
+* Log(L) = -39842.54, AIC-c = 80297.15 (277 estimated parameters)
+
+### Performing an exhaustive single breakpoint analysis
+Done with single breakpoint analysis.
+   Best sinlge break point location: 1863
+   c-AIC  = 76019.15113578374
+
+### Performing multi breakpoint analysis using a genetic algorithm
+Done with 2 breakpoint analysis.
+    Best break point locations: 269, 1852
+    c-AIC = 73442.12510220139
+Done with 3 breakpoint analysis.
+    Best break point locations: 269, 1226, 1916
+    c-AIC = 72059.94202786057
+Done with 4 breakpoint analysis.
+    Best break point locations: 269, 1225, 1503, 2329
+    c-AIC = 71885.78938185411
+Done with 5 breakpoint analysis.
+    Best break point locations: 269, 1225, 1503, 1935, 2328
+    c-AIC = 72709.06849423904
+
+
+(base) tomasmelgarejo@campus-046-253 ~ % 

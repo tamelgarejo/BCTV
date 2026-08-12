@@ -1,0 +1,37 @@
+(base) tomasmelgarejo@Tomass-MacBook-Pro ~ % cd /Applications/LDhat-master 
+(base) tomasmelgarejo@Tomass-MacBook-Pro LDhat-master % ./convert -seq FL-10-LH71-m-t-ld.fasta -freqcut 0.05 
+
+
+Reading 10 sequences of length 2911 bases .........
+
+Reading sequences in fasta format.
+Sequence :  1 OP748236_LH71-2022: T:  934 C:  488 A:  840 G:  646 -:    3 
+Sequence :  2 OP748241_LH71-2022: T:  945 C:  488 A:  844 G:  634 -:    0 
+Sequence :  3 OP748242_LH71-2022: T:  939 C:  491 A:  834 G:  645 -:    2 
+Sequence :  4 KT583731_LH71-2013: T:  940 C:  487 A:  834 G:  650 -:    0 
+Sequence :  5 KT583735_LH71-2013: T:  945 C:  483 A:  842 G:  641 -:    0 
+Sequence :  6 KT583738_LH71-2013: T:  942 C:  489 A:  841 G:  638 -:    1 
+Sequence :  7 KT583740_LH71-2013: T:  947 C:  486 A:  842 G:  636 -:    0 
+Sequence :  8 KT583742_LH71-2013: T:  940 C:  490 A:  836 G:  645 -:    0 
+Sequence :  9 KT583745_LH71-2013: T:  940 C:  489 A:  833 G:  647 -:    2 
+Sequence : 10 KT583748_LH71-2010: T:  941 C:  489 A:  836 G:  644 -:    1 
+
+Sequences read succesfully
+
+
+
+Segregating sites written to file	: sites.txt
+Locations of segregating sites to file	: locs.txt
+
+
+
+Summary of output data
+
+Segregating sites      =      165
+Average PWD            =   51.494
+Watterson theta        =   58.325
+Tajima D statistic     =   -0.584
+Fu and Li D* statistic =   -0.828
+Variance PWD           =  380.827
+
+(base) tomasmelgarejo@Tomass-MacBook-Pro LDhat-master % 

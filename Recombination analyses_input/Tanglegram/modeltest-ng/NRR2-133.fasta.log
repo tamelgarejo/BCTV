@@ -1,0 +1,216 @@
+Physical cores: 4
+Logical cores:  8
+Memory:         8GB
+Extensions:     AVX
+
+WARNING: Partition DATA: Sequences KT583728_CO_2013 and KT583730_CO_2013 are identical
+WARNING: Partition DATA: Sequences KX867045_Wor_2014 and OP748235_Wor_2022 are identical
+WARNING: Partition DATA: Sequences OL624878_SpCT_2021 and OL624880_SpCT_2021 are identical
+WARNING: Partition DATA: Sequences OL624878_SpCT_2021 and OP748234_SpCT_2022 are identical
+WARNING: Partition DATA: Sequences OP748232_SpCT_2022 and OP748233_SpCT_2022 are identical
+WARNING: Partition DATA: Sequences OP748238_Wor_2022 and OP748240_Wor_2022 are identical
+WARNING: MSA has not enough sites to infer reliable results
+Creating new checkpoint file: NRR2-133.fasta.ckp
+--------------------------------------------------------------------------------
+ModelTest-NG v0.1.7
+
+Input data:
+  MSA:        NRR2-133.fasta
+  Tree:       Maximum parsimony
+    file:           -
+  #taxa:            133
+  #sites:           826
+  #patterns:        421
+  Max. thread mem:  27 MB
+
+Output:
+  Log:           NRR2-133.fasta.log
+  Starting tree: NRR2-133.fasta.tree
+  Results:       NRR2-133.fasta.out
+
+Selection options:
+  # dna schemes:      11
+  # dna models:       88
+  include model parameters:
+    Uniform:         true
+    p-inv (+I):      true
+    gamma (+G):      true
+    both (+I+G):     true
+    free rates (+R): false
+    fixed freqs:     true
+    estimated freqs: true
+    #categories:     4
+  gamma rates mode:   mean
+  asc bias:           none
+  epsilon (opt):      0.01
+  epsilon (par):      0.05
+  keep branches:      false
+
+Additional options:
+  verbosity:        very low
+  threads:          1/4
+  RNG seed:         12345
+  subtree repeats:  enabled
+--------------------------------------------------------------------------------
+modeltest-ng was called as follows: 
+>> bin/modeltest-ng -i NRR2-133.fasta -d nt -h uigf -f ef 
+
+
+modeltest-ng: Warning: You are using one single thread out of 4 physical cores.
+modeltest-ng:          You can set the number of threads with -p argument.
+modeltest-ng: Try 'modeltest-ng --help' or 'modeltest-ng --usage' for more information
+
+Partition 1/1
+
+ ----ID---  ----MODEL---- ---Time--- -Elapsed--- -------LnL------- -Alpha- -P-inv-
+
+Computation of likelihood scores completed. It took 0h:00:28
+
+BIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM2uf+G4          6     -9126.0755     20058.9151         0.0000    0.4268
+       2  TPM3uf+G4          6     -9127.1071     20060.9783         2.0632    0.1521
+       3  TPM2uf+I+G4        7     -9124.1890     20061.8587         2.9436    0.0979
+       4  TIM2+G4            7     -9124.2353     20061.9512         3.0361    0.0935
+       5  HKY+G4             5     -9131.2892     20062.6258         3.7107    0.0667
+       6  TVM+G4             8     -9121.9649     20064.1271         5.2120    0.0315
+       7  TIM3+G4            7     -9125.4340     20064.3485         5.4335    0.0282
+       8  TPM3uf+I+G4        7     -9125.5232     20064.5270         5.6120    0.0258
+       9  TrN+G4             6     -9129.2037     20065.1714         6.2563    0.0187
+      10  TIM2+I+G4          8     -9122.4916     20065.1805         6.2654    0.0186
+--------------------------------------------------------------------------------
+Best model according to BIC
+---------------------------
+Model:              TPM2uf+G4
+lnL:                -9126.0755
+Frequencies:        0.2641 0.1908 0.1986 0.3465
+Subst. Rates:       0.7111 1.5129 0.7111 1.0000 1.5129 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.4758
+Score:              20058.9151
+Weight:             0.4268
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.8259
+Gamma-Inv:          0.1741
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3985
+Alpha:              0.4788
+Alpha-P.Inv:        0.6670
+P.Inv-Alpha:        0.1501
+Frequencies:        0.2604 0.1933 0.2055 0.3408 
+
+Commands:
+  > phyml  -i NRR2-133.fasta -m 010212 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR2-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR2-133.fasta --model TPM2uf+G4
+  > paup -s NRR2-133.fasta
+  > iqtree -s NRR2-133.fasta -m TPM2uf+G4
+
+AIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  GTR+I+G4          10     -9118.9394     18783.8788         0.0000    0.3016
+       2  TVM+I+G4           9     -9120.1816     18784.3631         0.4844    0.2367
+       3  GTR+G4             9     -9120.5247     18785.0494         1.1706    0.1679
+       4  TVM+G4             8     -9121.9649     18785.9299         2.0511    0.1081
+       5  TIM2+I+G4          8     -9122.4916     18786.9833         3.1045    0.0639
+       6  TPM2uf+I+G4        7     -9124.1890     18788.3781         4.4993    0.0318
+       7  TIM2+G4            7     -9124.2353     18788.4706         4.5918    0.0304
+       8  TIM3+I+G4          8     -9123.6138     18789.2276         5.3488    0.0208
+       9  TPM2uf+G4          6     -9126.0755     18790.1511         6.2723    0.0131
+      10  TIM3+G4            7     -9125.4340     18790.8679         6.9892    0.0092
+--------------------------------------------------------------------------------
+Best model according to AIC
+---------------------------
+Model:              GTR+I+G4
+lnL:                -9118.9394
+Frequencies:        0.2726 0.1975 0.2076 0.3224
+Subst. Rates:       0.5413 1.2102 0.7185 0.7465 1.5003 1.0000 
+Inv. sites prop:    0.1640
+Gamma shape:        0.6953
+Score:              18783.8788
+Weight:             0.3016
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.3345
+Gamma-Inv:          0.6655
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3985
+Alpha:              0.4808
+Alpha-P.Inv:        0.6767
+P.Inv-Alpha:        0.1557
+Frequencies:        0.2688 0.1984 0.2049 0.3279 
+
+Commands:
+  > phyml  -i NRR2-133.fasta -m 012345 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR2-133.fasta -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR2-133.fasta --model GTR+I+G4
+  > paup -s NRR2-133.fasta
+  > iqtree -s NRR2-133.fasta -m GTR+I+G4
+
+AICc      model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM2uf+G4          6     -9126.0755     19051.1511         0.0000    0.1642
+       2  TPM2uf+I+G4        7     -9124.1890     19051.3781         0.2270    0.1466
+       3  TIM2+G4            7     -9124.2353     19051.4706         0.3195    0.1400
+       4  TVM+G4             8     -9121.9649     19051.9299         0.7788    0.1112
+       5  TVM+I+G4           9     -9120.1816     19052.3631         1.2121    0.0896
+       6  TIM2+I+G4          8     -9122.4916     19052.9833         1.8322    0.0657
+       7  GTR+G4             9     -9120.5247     19053.0494         1.8983    0.0636
+       8  TPM3uf+G4          6     -9127.1071     19053.2143         2.0632    0.0585
+       9  TIM3+G4            7     -9125.4340     19053.8679         2.7169    0.0422
+      10  TPM3uf+I+G4        7     -9125.5232     19054.0464         2.8954    0.0386
+--------------------------------------------------------------------------------
+Best model according to AICc
+---------------------------
+Model:              TPM2uf+G4
+lnL:                -9126.0755
+Frequencies:        0.2641 0.1908 0.1986 0.3465
+Subst. Rates:       0.7111 1.5129 0.7111 1.0000 1.5129 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.4758
+Score:              19051.1511
+Weight:             0.1642
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.6002
+Gamma-Inv:          0.3998
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.3986
+Alpha:              0.4796
+Alpha-P.Inv:        0.6667
+P.Inv-Alpha:        0.1505
+Frequencies:        0.2643 0.1945 0.2052 0.3360 
+
+Commands:
+  > phyml  -i NRR2-133.fasta -m 010212 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR2-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR2-133.fasta --model TPM2uf+G4
+  > paup -s NRR2-133.fasta
+  > iqtree -s NRR2-133.fasta -m TPM2uf+G4
+Summary:
+
+Partition 1/1:
+                         Model         Score        Weight
+----------------------------------------------------------
+       BIC           TPM2uf+G4    20058.9151        0.4268
+       AIC            GTR+I+G4    18783.8788        0.3016
+      AICc           TPM2uf+G4    19051.1511        0.1642
+
+Execution results written to NRR2-133.fasta.out
+Starting tree written to NRR2-133.fasta.tree

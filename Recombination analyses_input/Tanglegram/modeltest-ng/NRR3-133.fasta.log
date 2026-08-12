@@ -1,0 +1,210 @@
+Physical cores: 4
+Logical cores:  8
+Memory:         8GB
+Extensions:     AVX
+
+WARNING: MSA has not enough sites to infer reliable results
+Creating new checkpoint file: NRR3-133.fasta.ckp
+--------------------------------------------------------------------------------
+ModelTest-NG v0.1.7
+
+Input data:
+  MSA:        NRR3-133.fasta
+  Tree:       Maximum parsimony
+    file:           -
+  #taxa:            133
+  #sites:           870
+  #patterns:        562
+  Max. thread mem:  36 MB
+
+Output:
+  Log:           NRR3-133.fasta.log
+  Starting tree: NRR3-133.fasta.tree
+  Results:       NRR3-133.fasta.out
+
+Selection options:
+  # dna schemes:      11
+  # dna models:       88
+  include model parameters:
+    Uniform:         true
+    p-inv (+I):      true
+    gamma (+G):      true
+    both (+I+G):     true
+    free rates (+R): false
+    fixed freqs:     true
+    estimated freqs: true
+    #categories:     4
+  gamma rates mode:   mean
+  asc bias:           none
+  epsilon (opt):      0.01
+  epsilon (par):      0.05
+  keep branches:      false
+
+Additional options:
+  verbosity:        very low
+  threads:          1/4
+  RNG seed:         12345
+  subtree repeats:  enabled
+--------------------------------------------------------------------------------
+modeltest-ng was called as follows: 
+>> bin/modeltest-ng -i NRR3-133.fasta -d nt -h uigf -f ef 
+
+
+modeltest-ng: Warning: You are using one single thread out of 4 physical cores.
+modeltest-ng:          You can set the number of threads with -p argument.
+modeltest-ng: Try 'modeltest-ng --help' or 'modeltest-ng --usage' for more information
+
+Partition 1/1
+
+ ----ID---  ----MODEL---- ---Time--- -Elapsed--- -------LnL------- -Alpha- -P-inv-
+
+Computation of likelihood scores completed. It took 0h:00:34
+
+BIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM3uf+G4          6    -12721.5691     27263.8628         0.0000    0.8486
+       2  HKY+G4             5    -12727.8720     27269.7002         5.8374    0.0458
+       3  TPM3uf+I+G4        7    -12721.1627     27269.8185         5.9557    0.0432
+       4  TIM3+G4            7    -12721.5229     27270.5390         6.6762    0.0301
+       5  TPM2uf+G4          6    -12725.7337     27272.1921         8.3293    0.0132
+       6  TVM+G4             8    -12719.2795     27272.8206         8.9578    0.0096
+       7  TrN+G4             6    -12727.5671     27275.8589        11.9961    0.0021
+       8  HKY+I+G4           6    -12727.6192     27275.9631        12.1003    0.0020
+       9  TPM1uf+G4          6    -12727.8426     27276.4098        12.5470    0.0016
+      10  TIM3+I+G4          8    -12721.0779     27276.4174        12.5546    0.0016
+--------------------------------------------------------------------------------
+Best model according to BIC
+---------------------------
+Model:              TPM3uf+G4
+lnL:                -12721.5691
+Frequencies:        0.2551 0.1714 0.2224 0.3511
+Subst. Rates:       0.7235 1.3972 1.0000 0.7235 1.3972 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.5944
+Score:              27263.8628
+Weight:             0.8486
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.9520
+Gamma-Inv:          0.0480
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.2721
+Alpha:              0.5944
+Alpha-P.Inv:        0.6918
+P.Inv-Alpha:        0.0531
+Frequencies:        0.2553 0.1705 0.2221 0.3522 
+
+Commands:
+  > phyml  -i NRR3-133.fasta -m 012012 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR3-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR3-133.fasta --model TPM3uf+G4
+  > paup -s NRR3-133.fasta
+  > iqtree -s NRR3-133.fasta -m TPM3uf+G4
+
+AIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TVM+G4             8    -12719.2795     25980.5590         0.0000    0.2669
+       2  TPM3uf+G4          6    -12721.5691     25981.1381         0.5792    0.1998
+       3  TVM+I+G4           9    -12718.9501     25981.9002         1.3413    0.1365
+       4  TPM3uf+I+G4        7    -12721.1627     25982.3253         1.7663    0.1103
+       5  GTR+G4             9    -12719.2450     25982.4900         1.9310    0.1016
+       6  TIM3+G4            7    -12721.5229     25983.0458         2.4869    0.0770
+       7  GTR+I+G4          10    -12718.8769     25983.7539         3.1949    0.0540
+       8  TIM3+I+G4          8    -12721.0779     25984.1557         3.5967    0.0442
+       9  TPM2uf+G4          6    -12725.7337     25989.4674         8.9084    0.0031
+      10  TIM2+G4            7    -12725.4775     25990.9550        10.3960    0.0015
+--------------------------------------------------------------------------------
+Best model according to AIC
+---------------------------
+Model:              TVM+G4
+lnL:                -12719.2795
+Frequencies:        0.2644 0.1711 0.2139 0.3506
+Subst. Rates:       0.6007 1.3111 0.8775 0.7749 1.3111 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.5944
+Score:              25980.5590
+Weight:             0.2669
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.6519
+Gamma-Inv:          0.3481
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.2721
+Alpha:              0.5944
+Alpha-P.Inv:        0.6912
+P.Inv-Alpha:        0.0531
+Frequencies:        0.2606 0.1709 0.2180 0.3505 
+
+Commands:
+  > phyml  -i NRR3-133.fasta -m 012314 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR3-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR3-133.fasta --model TVM+G4
+  > paup -s NRR3-133.fasta
+  > iqtree -s NRR3-133.fasta -m TVM+G4
+
+AICc      model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TPM3uf+G4          6    -12721.5691     26223.1381         0.0000    0.5990
+       2  TPM3uf+I+G4        7    -12721.1627     26226.3253         3.1872    0.1217
+       3  TVM+G4             8    -12719.2795     26226.5590         3.4208    0.1083
+       4  TIM3+G4            7    -12721.5229     26227.0458         3.9077    0.0849
+       5  TVM+I+G4           9    -12718.9501     26229.9002         6.7621    0.0204
+       6  TIM3+I+G4          8    -12721.0779     26230.1557         7.0176    0.0179
+       7  GTR+G4             9    -12719.2450     26230.4900         7.3518    0.0152
+       8  HKY+G4             5    -12727.8720     26230.7441         7.6059    0.0134
+       9  TPM2uf+G4          6    -12725.7337     26231.4674         8.3293    0.0093
+      10  GTR+I+G4          10    -12718.8769     26234.7539        11.6158    0.0018
+--------------------------------------------------------------------------------
+Best model according to AICc
+---------------------------
+Model:              TPM3uf+G4
+lnL:                -12721.5691
+Frequencies:        0.2551 0.1714 0.2224 0.3511
+Subst. Rates:       0.7235 1.3972 1.0000 0.7235 1.3972 1.0000 
+Inv. sites prop:    -
+Gamma shape:        0.5944
+Score:              26223.1381
+Weight:             0.5990
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.8345
+Gamma-Inv:          0.1655
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.2721
+Alpha:              0.5944
+Alpha-P.Inv:        0.6916
+P.Inv-Alpha:        0.0531
+Frequencies:        0.2567 0.1709 0.2212 0.3513 
+
+Commands:
+  > phyml  -i NRR3-133.fasta -m 012012 -f m -v 0 -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s NRR3-133.fasta -m GTRGAMMAX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa NRR3-133.fasta --model TPM3uf+G4
+  > paup -s NRR3-133.fasta
+  > iqtree -s NRR3-133.fasta -m TPM3uf+G4
+Summary:
+
+Partition 1/1:
+                         Model         Score        Weight
+----------------------------------------------------------
+       BIC           TPM3uf+G4    27263.8628        0.8486
+       AIC              TVM+G4    25980.5590        0.2669
+      AICc           TPM3uf+G4    26223.1381        0.5990
+
+Execution results written to NRR3-133.fasta.out
+Starting tree written to NRR3-133.fasta.tree

@@ -1,0 +1,62 @@
+════════════════════════════════════════════════════════════════════════════════
+3SEQ -- Full Run
+════════════════════════════════════════════════════════════════════════════════
+
+COMMAND:
+  -f FL-133-m-t.fasta -id run3 -L200 -t1e-25
+
+Using 133 sequences as parents.
+Using 133 sequences as children.
+
+Need a p-value of 4.34814e-32 to survive multiple comparisons correction.
+
+All recombinant triplets will be recorded to the file "run3.3s.rec".
+
+Long recombinants will be recorded to the file "run3.3s.longRec".
+
+Searching for P-value table file...
+
+Loading P-value table from file "/Applications/3seq/my3seqTable900"
+  Table size : 900 * 900 * 900
+
+This will take 927 MB of memory (RAM). Proceed? (Y/N) - YES
+
+Please be patient while the table loads into memory.
+This will typically take less than twenty seconds.
+
+────────────────────────────────────────────────────────────────────────────────
+
+                                                Recombinant
+Progress    Time Elapsed    Minimum P-Value    Triplets Found
+100.000%      000:00:38       0.000000e+00           204963
+
+────────────────────────────────────────────────────────────────────────────────
+
+Number of triples tested :              2.29984e+06
+Number of p-values computed exactly :   2.29984e+06
+Number of p-values approximated (HS) :  0
+Number of p-values not computed :       0
+
+Number of recombinant triplets :                               	204963
+Number of distinct recombinant sequences :                     	131
+Number of distinct recombinant sequences at least 200nt long : 	131
+Longest of short recombinant segments :                        	1433nt
+
+────────────────────────────────────────────────────────────────────────────────
+
+Rejection of the null hypothesis of clonal evolution at p = 0
+                                                        p = 0.000e+00
+                                            Uncorrected p = 0
+                                            Bonferroni  p = 0
+
+────────────────────────────────────────────────────────────────────────────────
+
+The histogram of P-values has been saved in the file "run3.3s.pvalHist".
+
+════════════════════════════════════════════════════════════════════════════════
+
+
+                                            ╔══════════════════════════════════╗
+                                            ║ Log saved at 2026/03/11 14:32:40 ║
+                                            ╚══════════════════════════════════╝
+

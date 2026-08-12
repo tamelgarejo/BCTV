@@ -1,0 +1,38 @@
+(base) tomasmelgarejo@Tomass-MacBook-Pro LDhat-master % ./convert -seq FL-12-SpCT-m-t-ld.fasta -freqcut 0.05
+
+
+Reading 12 sequences of length 2922 bases .........
+
+Reading sequences in fasta format.
+Sequence :  1 OP019706_SpCT-2019: T:  918 C:  531 A:  845 G:  628 -:    0 
+Sequence :  2 OP748230_SpCT-2022: T:  913 C:  531 A:  843 G:  634 -:    1 
+Sequence :  3 KT583749_SpCT-2014: T:  909 C:  535 A:  845 G:  633 -:    0 
+Sequence :  4 AY548948_SpCT-1996: T:  914 C:  530 A:  843 G:  635 -:    0 
+Sequence :  5 OP748232_SpCT-2022: T:  909 C:  534 A:  848 G:  631 -:    0 
+Sequence :  6 OP748233_SpCT-2022: T:  910 C:  532 A:  848 G:  632 -:    0 
+Sequence :  7 OP748234_SpCT-2022: T:  910 C:  533 A:  845 G:  634 -:    0 
+Sequence :  8 OL624876_SpCT-2021: T:  912 C:  531 A:  846 G:  633 -:    0 
+Sequence :  9 OL624877_SpCT-2021: T:  911 C:  533 A:  847 G:  631 -:    0 
+Sequence : 10 OL624878_SpCT-2021: T:  913 C:  531 A:  848 G:  630 -:    0 
+Sequence : 11 OL624879_SpCT-2021: T:  908 C:  531 A:  850 G:  633 -:    0 
+Sequence : 12 OL624880_SpCT-2021: T:  909 C:  532 A:  847 G:  634 -:    0 
+
+Sequences read succesfully
+
+
+
+Segregating sites written to file	: sites.txt
+Locations of segregating sites to file	: locs.txt
+
+
+
+Summary of output data
+
+Segregating sites      =      141
+Average PWD            =   30.909
+Watterson theta        =   46.691
+Tajima D statistic     =   -1.583
+Fu and Li D* statistic =   -1.683
+Variance PWD           =  331.956
+
+(base) tomasmelgarejo@Tomass-MacBook-Pro LDhat-master % 
