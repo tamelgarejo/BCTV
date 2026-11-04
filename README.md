@@ -432,10 +432,7 @@ Software versions, command-line parameters, random seeds, and analysis scripts a
 
 ## Citation
 
-> **Melgarejo, T.A., Chen, L.F, Macedo, M.A., Cespedes, M.K., Turini, T., Wintermantel, 
-W.M., and Gilbertson, R.L. 2026. What a tangled web we weave: How agriculture, a 
-polyphagous insect vector and rampant recombination drove the emergence, evolution and 
-economic importance of beet curly top virus in western North America**
+Melgarejo, T. A., Chen, L. F., Macedo, M. A., Cespedes, M. K., Turini, T., Wintermantel, W. M., & Gilbertson, R. L. (2026). What a tangled web we weave: how agriculture, a polyphagous insect vector, and rampant recombination drove the emergence, evolution, and economic importance of the geminivirus beet curly top virus in western North America. Journal of Virology. https://doi.org/10.1128/jvi.00840-26
 
 ## Contact
 
